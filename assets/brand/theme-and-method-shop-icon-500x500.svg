@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<style>
+@font-face { font-family: 'Bodoni Moda'; src: url('../fonts/BodoniModa-Variable.ttf'); }
+@font-face { font-family: 'Manrope'; src: url('../fonts/Manrope-Variable.ttf'); }
+.serif { font-family: 'Bodoni Moda', Didot, serif; font-weight: 400; }
+.sans { font-family: 'Manrope', Arial, sans-serif; font-weight: 400; }
+</style><rect width="500" height="500" fill="#FFFFFF"/>
+<circle cx="250" cy="250" r="198" fill="none" stroke="#0B0B0B" stroke-width="4"/>
+<line x1="250" y1="130" x2="250" y2="370" stroke="#0B0B0B" stroke-width="3"/>
+<text x="162" y="287" class="serif" font-size="160" text-anchor="middle" fill="#0B0B0B">T</text>
+<text x="338" y="280" class="sans" font-size="116" text-anchor="middle" fill="#0B0B0B">M</text>
+</svg>

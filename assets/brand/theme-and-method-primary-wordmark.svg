@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="600" viewBox="0 0 2400 600">
+<style>
+@font-face { font-family: 'Bodoni Moda'; src: url('../fonts/BodoniModa-Variable.ttf'); }
+@font-face { font-family: 'Manrope'; src: url('../fonts/Manrope-Variable.ttf'); }
+.serif { font-family: 'Bodoni Moda', Didot, serif; font-weight: 400; }
+.sans { font-family: 'Manrope', Arial, sans-serif; font-weight: 400; }
+</style>
+<text x="145" y="337" class="serif" font-size="220" fill="#0B0B0B">THEME</text>
+<line x1="1170" y1="105" x2="1170" y2="365" stroke="#0B0B0B" stroke-width="3"/>
+<text x="1240" y="330" class="sans" font-size="145" fill="#0B0B0B">&amp; METHOD</text>
+<text x="1200" y="490" class="sans" font-size="34" letter-spacing="12" text-anchor="middle" fill="#0B0B0B">USEFUL SYSTEMS, THOUGHTFULLY STYLED.</text>
+</svg>

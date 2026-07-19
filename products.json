@@ -1,0 +1,105 @@
+{
+  "shop": "ThemeAndMethod",
+  "synced_at": "2026-07-19T00:00:00Z",
+  "products": [
+    {
+      "id": 1699490394,
+      "name": "Easy Budget Planner",
+      "description": "A flexible, visual way to see where your money is going.",
+      "url": "https://www.etsy.com/listing/1699490394/my-easy-budget-a-flexible-budget-planner",
+      "image": "assets/products/1699490394-easy-budget-planner-live-cover.webp",
+      "categories": ["money"],
+      "label": "Money",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1684563341,
+      "name": "Ultimate Weekly Planner",
+      "description": "Bring the whole week into focus, without making it feel heavy.",
+      "url": "https://www.etsy.com/listing/1684563341/ultimate-weekly-planner-digital-weekly",
+      "image": "assets/products/1684563341-ultimate-weekly-planner-live-cover.webp",
+      "categories": ["planning"],
+      "label": "Planning",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1693934066,
+      "name": "Smart Savings Tracker",
+      "description": "Make every goal visible and every contribution feel meaningful.",
+      "url": "https://www.etsy.com/listing/1693934066/smart-savings-tracker-savings-challenge",
+      "image": "assets/products/1693934066-savings-tracker-live-cover.webp",
+      "categories": ["money"],
+      "label": "Money",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1665892770,
+      "name": "TimeTrack Assistant",
+      "description": "Understand how your time is spent and plan it with intention.",
+      "url": "https://www.etsy.com/listing/1665892770/timetrack-assistant-time-tracker",
+      "image": "assets/products/1665892770-time-tracker-live-cover.webp",
+      "categories": ["productivity"],
+      "label": "Productivity",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1756798316,
+      "name": "Paycheck Budget",
+      "description": "Plan around the way money actually arrives — weekly, monthly or by paycheck.",
+      "url": "https://www.etsy.com/listing/1756798316/paycheck-to-paycheck-budget-flexible",
+      "image": "assets/products/1756798316-paycheck-budget-live-cover.webp",
+      "categories": ["money"],
+      "label": "Money",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1704625566,
+      "name": "Digital Sticky Notes",
+      "description": "A flexible canvas for ideas, plans and everything in between.",
+      "url": "https://www.etsy.com/listing/1704625566/sticky-notes-planner-google-sheet-canvas",
+      "image": "assets/products/1704625566-sticky-notes-planner-live-cover.webp",
+      "categories": ["planning", "productivity"],
+      "label": "Planning",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1572532715,
+      "name": "Debt Payoff Tracker",
+      "description": "Compare snowball and avalanche strategies, then watch the balance fall.",
+      "url": "https://www.etsy.com/listing/1572532715/smart-debt-payoff-tracker-snowball",
+      "image": "assets/products/1572532715-debt-payoff-tracker-live-cover.webp",
+      "categories": ["money"],
+      "label": "Money",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1657953150,
+      "name": "Pomodoro Task Doer",
+      "description": "Turn focused sessions into visible, satisfying progress.",
+      "url": "https://www.etsy.com/listing/1657953150/pomodoro-task-doer-google-sheets-2025",
+      "image": "assets/products/1657953150-pomodoro-task-tracker-live-cover.webp",
+      "categories": ["productivity"],
+      "label": "Productivity",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    },
+    {
+      "id": 1861677352,
+      "name": "Eisenhower Decision Matrix",
+      "description": "Decide what matters now, what waits and what can leave your list.",
+      "url": "https://www.etsy.com/listing/1861677352/eisenhower-decision-matrix-calendar",
+      "image": "assets/products/1861677352-eisenhower-matrix-live-cover.webp",
+      "categories": ["planning", "productivity"],
+      "label": "Planning",
+      "theme": "Harmony",
+      "format": "Google Sheets"
+    }
+  ]
+}
